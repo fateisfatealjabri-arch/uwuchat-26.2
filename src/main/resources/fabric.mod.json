@@ -9,11 +9,11 @@
   "environment": "client",
   "entrypoints": {
     "client": [
-      "com.example.uwuchat.UwuChatClient"
+      "uwuchat.UwuChatClient"
     ]
   },
   "mixins": [
-    "uwuchat.mixins.json"
+    "uwu-chat.mixins.json"
   ],
   "depends": {
     "fabricloader": ">=0.19.0",
