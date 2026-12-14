@@ -1,7 +1,7 @@
 package uwuchat;
 
 import net.fabricmc.api.ClientModInitializer;
-import net.fabricmc.fabric.api.client.command.v2.ClientCommandManager;
+import net.fabricmc.fabric.api.client.command.v2.ClientCommands;
 import net.fabricmc.fabric.api.client.command.v2.ClientCommandRegistrationCallback;
 import net.minecraft.network.chat.Component;
 
@@ -11,7 +11,7 @@ public class UwuChatClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
         ClientCommandRegistrationCallback.EVENT.register((dispatcher, registryAccess) -> {
-            dispatcher.register(ClientCommandManager.literal("uwu")
+            dispatcher.register(ClientCommands.literal("uwu")
                 .executes(context -> {
                     enabled = !enabled;
                     String state = enabled ? "§dON uwu" : "§7OFF";
